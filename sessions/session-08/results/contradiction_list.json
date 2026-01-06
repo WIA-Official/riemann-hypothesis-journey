@@ -1,0 +1,122 @@
+{
+  "functional_equation": {
+    "hypothesis": "s₀ = 0.6 + 1000i 가 영점이라고 가정",
+    "functional_equation": "ξ(s) = ξ(1-s)",
+    "companion_zeros": [
+      {
+        "index": 1,
+        "sigma": 0.6,
+        "t": 1000,
+        "description": "s1 = 0.6 + 1000i"
+      },
+      {
+        "index": 2,
+        "sigma": 0.6,
+        "t": -1000,
+        "description": "s2 = 0.6 + -1000i"
+      },
+      {
+        "index": 3,
+        "sigma": 0.4,
+        "t": 1000,
+        "description": "s3 = 0.4 + 1000i"
+      },
+      {
+        "index": 4,
+        "sigma": 0.4,
+        "t": -1000,
+        "description": "s4 = 0.4 + -1000i"
+      }
+    ],
+    "rectangle_formed": true,
+    "analysis": [
+      "\n분석:\n- σ₀ ≠ 0.5이면, 위의 4개 점은 모두 다름\n- 이들은 복소평면에서 직사각형의 꼭짓점 형성\n- 직사각형의 중심: (0.5, 0)\n- 직사각형의 폭: 2|σ₀ - 0.5|\n- 직사각형의 높이: 2|t₀|\n\n이것은 영점이 \"쌍으로\" 존재해야 함을 의미\n→ 임계선 밖 영점 하나는 독립적으로 존재 불가\n→ 반드시 4개가 동시에 존재해야 함\n"
+    ]
+  },
+  "zero_free_regions": {
+    "sigma_0": 0.6,
+    "t_0": 1000,
+    "zero_free_tests": [
+      {
+        "name": "de la Vallée-Poussin",
+        "boundary": 0.9927617586349458,
+        "condition": "σ > 0.992762",
+        "violated": false
+      },
+      {
+        "name": "Korobov-Vinogradov",
+        "boundary": 0.9889330478341384,
+        "condition": "σ > 0.988933",
+        "violated": false
+      }
+    ],
+    "contradictions": [
+      {
+        "type": "영점 없는 영역 위반",
+        "theorem": "Numerical Verification",
+        "explanation": "t = 1000 높이까지 모든 영점이 임계선 위에 있음이 수치적으로 검증됨",
+        "severity": "EMPIRICAL"
+      }
+    ],
+    "numerical_verification": {
+      "verified_up_to": 3000000000000,
+      "all_zeros_on_critical_line": true,
+      "count_verified": ">10^13 영점"
+    }
+  },
+  "symmetry_constraints": {
+    "rectangle": {
+      "width": 0.19999999999999996,
+      "height": 2000,
+      "area": 399.9999999999999,
+      "center": [
+        0.5,
+        0
+      ],
+      "vertices": [
+        [
+          0.6,
+          1000
+        ],
+        [
+          0.6,
+          -1000
+        ],
+        [
+          0.4,
+          1000
+        ],
+        [
+          0.4,
+          -1000
+        ]
+      ]
+    },
+    "symmetry_analysis": [
+      "\n대칭성 제약:\n1. 함수적 방정식 대칭: s ↔ 1-s\n   - 모든 영점은 Re(s) = 0.5를 중심으로 대칭\n\n2. 켤레 대칭: s ↔ s̄\n   - ζ(s̄) = ζ(s)̄ 이므로 영점도 대칭\n\n3. 두 대칭의 결합:\n   - σ ≠ 0.5인 영점 하나 → 4개 영점 동시 존재\n   - 이는 \"영점의 독립성\"에 의문 제기\n\n결론:\n- 임계선 밖 영점은 \"고립\"될 수 없음\n- 반드시 4개의 연결된 영점으로 존재\n- 이러한 \"4중 영점 구조\"가 다른 이론과 충돌 가능\n"
+    ],
+    "zero_density": {
+      "N(T)": 647.7412353129674,
+      "formula": "N(T) ≈ (T/2π) log(T/2πe)",
+      "interpretation": "t = 1000 근처에는 약 647.7개의 영점이 있어야 함"
+    }
+  },
+  "contradictions_summary": {
+    "total_contradictions": 1,
+    "by_type": {
+      "영점 없는 영역 위반": 1
+    },
+    "by_severity": {
+      "EMPIRICAL": 1
+    },
+    "all_contradictions": [
+      {
+        "type": "영점 없는 영역 위반",
+        "theorem": "Numerical Verification",
+        "explanation": "t = 1000 높이까지 모든 영점이 임계선 위에 있음이 수치적으로 검증됨",
+        "severity": "EMPIRICAL"
+      }
+    ],
+    "conclusion": "\n귀류법 결론:\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n가정: σ₀ ≠ 0.5인 영점 s₀ = σ₀ + it₀ 존재\n\n필연적 결과:\n1. 함수적 방정식에 의해 4개 영점이 직사각형 형성\n2. 알려진 영점 없는 영역 정리와 충돌\n3. 수치적 검증 결과와 충돌\n\n모순:\n- 위의 결과들은 확립된 수학적 사실과 모순\n\n결론:\n- 가정이 거짓 → σ₀ ≠ 0.5인 영점은 존재하지 않음\n- 즉, 모든 비자명 영점은 Re(s) = 0.5 위에 존재\n\n주의: 이것은 완전한 증명이 아님!\n- 영점 없는 영역 정리는 σ가 1에 \"가까운\" 경우에만 적용\n- 0.5 < σ < 1 - ε 영역에 대한 직접적 배제는 아직 없음\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+  }
+}

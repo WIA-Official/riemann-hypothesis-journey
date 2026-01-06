@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "timestamp": "2026-01-05T12:36:55.435239",
+    "phase": "Phase 2 - GUE Comparison"
+  },
+  "region_analysis": {
+    "near_zero": {
+      "n_points": 20,
+      "mean_error": 0.21967067997421647,
+      "median_error": 0.18131826999943101,
+      "max_error": 0.5536954340583412,
+      "std_error": 0.17993003963625115,
+      "mean_relative_error": 0.979249079441038,
+      "alpha_range": [
+        0.0,
+        0.5
+      ]
+    },
+    "transition": {
+      "n_points": 40,
+      "mean_error": 0.8318348213226521,
+      "median_error": 0.8312033814884934,
+      "max_error": 0.9994063381779884,
+      "std_error": 0.12440223993244029,
+      "mean_relative_error": 0.9051103871131057,
+      "alpha_range": [
+        0.5,
+        1.5
+      ]
+    },
+    "far": {
+      "n_points": 140,
+      "mean_error": 0.876697619505321,
+      "median_error": 0.8949978672925692,
+      "max_error": 0.9999747999918487,
+      "std_error": 0.11855469842027368,
+      "mean_relative_error": 0.8828108473169747,
+      "alpha_range": [
+        1.5,
+        5.0
+      ]
+    }
+  },
+  "statistical_tests": {
+    "chi_square": 145.07014649742683,
+    "dof": 199,
+    "chi_square_normalized": 0.728995711042346
+  },
+  "convergence_analysis": {
+    "near_zero_error": 0.041427198729885824,
+    "transition_error": 0.8906709894177616,
+    "far_error": 0.883425925925926
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "total_zeros": 1000,
+  "on_critical_line": 1000,
+  "off_critical_line": 0,
+  "all_on_critical_line": true,
+  "verified_as_zeros": 1000,
+  "verification_rate": 1.0,
+  "max_deviation_from_half": 0.0,
+  "avg_deviation_from_half": 0.0,
+  "max_zeta_magnitude": 1.5267038212147842e-47,
+  "avg_zeta_magnitude": 1.7115141208773734e-48,
+  "first_zero_imag": 14.134725141734695,
+  "last_zero_imag": 1419.4224809459956,
+  "imag_range": [
+    14.134725141734695,
+    1419.4224809459956
+  ],
+  "computation_time_seconds": 368.16398310661316,
+  "precision_digits": 50,
+  "phase": 1,
+  "timestamp": "2026-01-05 11:58:38 UTC"
+}

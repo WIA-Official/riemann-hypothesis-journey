@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "timestamp": "2026-01-05T12:15:54.496736",
+    "method": "Montgomery-GUE formula"
+  },
+  "error_statistics": {
+    "mean_error": 0.8020223659156767,
+    "median_error": 0.7977718252202117,
+    "max_error": 0.9999747999918487,
+    "std_error": 0.23273568161993652
+  },
+  "level_repulsion": {
+    "alpha_near_zero": -0.02499999999999991,
+    "R2_near_zero": 0.0,
+    "repulsion_confirmed": 1
+  },
+  "error_details": []
+}

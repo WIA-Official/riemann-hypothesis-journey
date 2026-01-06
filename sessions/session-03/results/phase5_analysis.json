@@ -1,0 +1,198 @@
+{
+  "convergence_to_gue": [
+    {
+      "region": 1,
+      "height_center": 146.62083132237098,
+      "height_range": [
+        14.134725141734695,
+        279.10693750300726
+      ],
+      "count": 125,
+      "number_variance": 0.24998400000000004,
+      "gue_prediction": 0.9548927450607705,
+      "ratio_to_gue": 0.2617927524248713,
+      "correlation": -0.4715253501496315
+    },
+    {
+      "region": 2,
+      "height_center": 375.6998661844822,
+      "height_range": [
+        279.10693750300726,
+        472.29279486595703
+      ],
+      "count": 125,
+      "number_variance": 0.24998400000000004,
+      "gue_prediction": 0.9548927450607705,
+      "ratio_to_gue": 0.2617927524248713,
+      "correlation": -0.41182398299657075
+    },
+    {
+      "region": 3,
+      "height_center": 559.7622311709754,
+      "height_range": [
+        472.29279486595703,
+        647.2316674759936
+      ],
+      "count": 125,
+      "number_variance": 0.249984,
+      "gue_prediction": 0.9548927450607705,
+      "ratio_to_gue": 0.26179275242487127,
+      "correlation": -0.39068538916918666
+    },
+    {
+      "region": 4,
+      "height_center": 729.6047005469007,
+      "height_range": [
+        647.2316674759936,
+        811.9777336178079
+      ],
+      "count": 125,
+      "number_variance": 0.26585600000000004,
+      "gue_prediction": 0.9548927450607705,
+      "ratio_to_gue": 0.2784145144835933,
+      "correlation": -0.41653590270426877
+    },
+    {
+      "region": 5,
+      "height_center": 891.2290247616454,
+      "height_range": [
+        811.9777336178079,
+        970.4803159054829
+      ],
+      "count": 125,
+      "number_variance": 0.28185600000000005,
+      "gue_prediction": 0.9548927450607705,
+      "ratio_to_gue": 0.2951703230105308,
+      "correlation": -0.3796516799499859
+    },
+    {
+      "region": 6,
+      "height_center": 1047.0674181479008,
+      "height_range": [
+        970.4803159054829,
+        1123.6545203903186
+      ],
+      "count": 125,
+      "number_variance": 0.297856,
+      "gue_prediction": 0.9548927450607705,
+      "ratio_to_gue": 0.31192613153746823,
+      "correlation": -0.3756957567546912
+    },
+    {
+      "region": 7,
+      "height_center": 1198.5162747778886,
+      "height_range": [
+        1123.6545203903186,
+        1273.3780291654589
+      ],
+      "count": 125,
+      "number_variance": 0.29785600000000007,
+      "gue_prediction": 0.9548927450607705,
+      "ratio_to_gue": 0.3119261315374683,
+      "correlation": -0.38330443341481985
+    },
+    {
+      "region": 8,
+      "height_center": 1346.4002550557273,
+      "height_range": [
+        1273.3780291654589,
+        1419.4224809459956
+      ],
+      "count": 124,
+      "number_variance": 0.26586888657648283,
+      "gue_prediction": 0.9548927450607705,
+      "ratio_to_gue": 0.2784280097966004,
+      "correlation": -0.3810099231731946
+    }
+  ],
+  "super_gue_analysis": [
+    {
+      "L": 0.5,
+      "observed": 0.073633615206803,
+      "gue": 0.6739707739700389,
+      "poisson": 0.5,
+      "ratio_gue": 0.10925342470425335,
+      "ratio_poisson": 0.147267230413606
+    },
+    {
+      "L": 1.0,
+      "observed": 0.24781225029723467,
+      "gue": 0.8144317595154046,
+      "poisson": 1.0,
+      "ratio_gue": 0.3042762605975552,
+      "ratio_poisson": 0.24781225029723467
+    },
+    {
+      "L": 2.0,
+      "observed": 0.27394387538942067,
+      "gue": 0.9548927450607705,
+      "poisson": 2.0,
+      "ratio_gue": 0.28688444519702216,
+      "ratio_poisson": 0.13697193769471033
+    },
+    {
+      "L": 3.0,
+      "observed": 0.2750094406883281,
+      "gue": 1.0370571544191458,
+      "poisson": 3.0,
+      "ratio_gue": 0.265182530698957,
+      "ratio_poisson": 0.09166981356277604
+    },
+    {
+      "L": 5.0,
+      "observed": 0.2677446777415722,
+      "gue": 1.140572068088757,
+      "poisson": 5.0,
+      "ratio_gue": 0.23474595357242856,
+      "ratio_poisson": 0.053548935548314434
+    },
+    {
+      "L": 10.0,
+      "observed": 0.376995401152302,
+      "gue": 1.2810330536341228,
+      "poisson": 10.0,
+      "ratio_gue": 0.29429014347663823,
+      "ratio_poisson": 0.037699540115230204
+    }
+  ],
+  "level_repulsion": {
+    "beta": 1.0134270568550316,
+    "std_error": 0.3876195352197515,
+    "r_squared": 0.34461117514800893,
+    "interpretation": "GOE: \u03b2\u22481"
+  },
+  "rh_consistency_test": {
+    "consecutive_correlation": {
+      "value": -0.3896947646685818,
+      "p_value": 1.859769208937244e-73,
+      "gue_expected": -0.27,
+      "deviation": 0.11969476466858175
+    },
+    "clustering": {
+      "runs": 1276,
+      "expected_runs": 1000.4997498749375,
+      "ratio": 1.2753626376813187
+    },
+    "symmetry": {
+      "skewness": 0.4932703794638745,
+      "interpretation": "symmetric"
+    },
+    "extremes": {
+      "count": 8,
+      "expected_normal": 5.997,
+      "ratio": 1.3340003335000834
+    },
+    "overall": {
+      "anomaly_score": 2,
+      "max_score": 4,
+      "interpretation": "warning",
+      "rh_consistent": false
+    }
+  },
+  "conclusions": {
+    "super_gue_likely_origin": "finite_size_effect",
+    "gue_connection": "strong",
+    "rh_violation_evidence": "none",
+    "self_adjoint_implication": "consistent_but_unproven"
+  }
+}

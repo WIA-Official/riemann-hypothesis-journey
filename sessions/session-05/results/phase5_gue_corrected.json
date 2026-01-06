@@ -1,0 +1,18 @@
+{
+  "n_matrices": 2000,
+  "matrix_size": 500,
+  "alpha_GUE_mean": 0.16456298216663617,
+  "alpha_GUE_std": 0.05749798141671307,
+  "alpha_GUE_median": 0.1639925169773547,
+  "alpha_GUE_min": -0.005589316514955458,
+  "alpha_GUE_max": 0.35377939183775126,
+  "confidence_interval_95": [
+    0.05176198894472644,
+    0.27981388061373225
+  ],
+  "mean_spacing_check": {
+    "mean": 1.0,
+    "std": 1.1822702383289872e-16
+  },
+  "timestamp": "2026-01-05T14:07:55.527157"
+}

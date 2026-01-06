@@ -1,0 +1,14 @@
+{
+  "session": "14",
+  "timestamp": "2026-01-05T16:26:30.031584437+00:00",
+  "max_n": 15000,
+  "num_zeros": 500,
+  "all_positive": true,
+  "minimum_value": 0.24001174976567455,
+  "minimum_index": 1,
+  "maximum_value": 1477.744018632715,
+  "maximum_index": 1464,
+  "n0_positivity": 601102,
+  "proof_status": "PARTIAL: All computed positive",
+  "computation_time_sec": 461.810422258
+}

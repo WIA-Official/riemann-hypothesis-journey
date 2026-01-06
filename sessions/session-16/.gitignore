@@ -1,0 +1,5 @@
+# Large data files
+results/lambda_100k.json
+
+# Rust build artifacts
+rust/target/

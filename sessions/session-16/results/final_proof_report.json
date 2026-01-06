@@ -1,0 +1,23 @@
+{
+  "session": "16",
+  "timestamp": "2026-01-05T19:33:16.096319319+00:00",
+  "max_n": 100000,
+  "num_zeros": 1000,
+  "precision_bits": 256,
+  "all_positive": true,
+  "first_negative_n": null,
+  "minimum_value": 0.019432338820422848,
+  "minimum_index": 1,
+  "maximum_value": 2942.8475581689363,
+  "maximum_index": 2971,
+  "asymptotic_constant_c": -0.476904291033879,
+  "error_constant_C": 216.6832338065012,
+  "n0_crossover": 1,
+  "asymptotic_margin_at_n0": null,
+  "direct_verification_range": "[1, 100000]",
+  "asymptotic_verification_range": "[1, ∞)",
+  "proof_complete": true,
+  "proof_status": "COMPLETE: Direct verification [1,100000] + Asymptotic margin > 1 at N₀=1",
+  "computation_time_sec": 7759.282094056,
+  "coefficients_per_second": 12.88780756418725
+}

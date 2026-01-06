@@ -1,0 +1,17 @@
+{
+  "chi_square": {
+    "statistic": 78.76957462062418,
+    "p_value": 0.0002459588904122786,
+    "degrees_of_freedom": 40,
+    "valid_bins": 41
+  },
+  "kolmogorov_smirnov": {
+    "statistic": 0.0406097721013447,
+    "p_value": 0.0022590377101649396
+  },
+  "mean_absolute_error": 0.07353324902485862,
+  "wigner_mean": 0.8862269254527579,
+  "empirical_mean": 0.9994032236263278,
+  "wigner_variance": 0.214602,
+  "empirical_variance": 0.14767896510630088
+}

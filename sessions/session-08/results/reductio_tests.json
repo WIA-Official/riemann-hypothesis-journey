@@ -1,0 +1,67 @@
+[
+  {
+    "sigma": 0.6,
+    "t": 1000,
+    "num_contradictions": 1,
+    "contradictions": [
+      {
+        "type": "영점 없는 영역 위반",
+        "theorem": "Numerical Verification",
+        "explanation": "t = 1000 높이까지 모든 영점이 임계선 위에 있음이 수치적으로 검증됨",
+        "severity": "EMPIRICAL"
+      }
+    ]
+  },
+  {
+    "sigma": 0.7,
+    "t": 100,
+    "num_contradictions": 1,
+    "contradictions": [
+      {
+        "type": "영점 없는 영역 위반",
+        "theorem": "Numerical Verification",
+        "explanation": "t = 100 높이까지 모든 영점이 임계선 위에 있음이 수치적으로 검증됨",
+        "severity": "EMPIRICAL"
+      }
+    ]
+  },
+  {
+    "sigma": 0.4,
+    "t": 1000,
+    "num_contradictions": 1,
+    "contradictions": [
+      {
+        "type": "영점 없는 영역 위반",
+        "theorem": "Numerical Verification",
+        "explanation": "t = 1000 높이까지 모든 영점이 임계선 위에 있음이 수치적으로 검증됨",
+        "severity": "EMPIRICAL"
+      }
+    ]
+  },
+  {
+    "sigma": 0.99,
+    "t": 10000,
+    "num_contradictions": 1,
+    "contradictions": [
+      {
+        "type": "영점 없는 영역 위반",
+        "theorem": "Numerical Verification",
+        "explanation": "t = 10000 높이까지 모든 영점이 임계선 위에 있음이 수치적으로 검증됨",
+        "severity": "EMPIRICAL"
+      }
+    ]
+  },
+  {
+    "sigma": 0.55,
+    "t": 14.134,
+    "num_contradictions": 1,
+    "contradictions": [
+      {
+        "type": "영점 없는 영역 위반",
+        "theorem": "Numerical Verification",
+        "explanation": "t = 14.134 높이까지 모든 영점이 임계선 위에 있음이 수치적으로 검증됨",
+        "severity": "EMPIRICAL"
+      }
+    ]
+  }
+]

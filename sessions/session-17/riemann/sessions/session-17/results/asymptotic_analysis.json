@@ -1,0 +1,16 @@
+{
+  "session": 17,
+  "title": "\ub9ac\ub9cc \uac00\uc124 \ucd5c\uc885 \uc99d\uba85 \uc644\uc131 - \uc810\uadfc \ub9c8\uc9c4 \ub17c\uc99d",
+  "data_source": "Session 16: 100,000 Li coefficients",
+  "asymptotic_formula": "\u03bb\u2099 \u2248 (n/2)\u00b7log(n) + c\u00b7n + 0.25\u00b7log(n)",
+  "asymptotic_constant_c": -1.34172286830314,
+  "error_bound_constant_C": 120.7013489094264,
+  "critical_threshold_N0": null,
+  "total_coefficients": 201,
+  "all_positive": true,
+  "min_lambda": 0.019432338820422848,
+  "max_lambda": 2942.8475581689363,
+  "min_margin": 0.0006566378905867171,
+  "margin_above_1_from_N0": false,
+  "proof_status": "INCOMPLETE"
+}

@@ -1,0 +1,96 @@
+{
+  "session": 19,
+  "title": "Asymptotic Formula Comparison",
+  "candidates": {
+    "Python_Session17": {
+      "c": -1.34172286830314,
+      "description": "c = \u03b3 - 1 - log(2\u03c0)/2",
+      "source": "Session 17 implementation"
+    },
+    "Rust_Session18": {
+      "c": -0.476904291033879,
+      "description": "c = (1 + \u03b3 - ln(4\u03c0))/2",
+      "source": "Session 18 implementation"
+    },
+    "Theoretical_Correct": {
+      "c": -1.1303307007539063,
+      "description": "c = (\u03b3 - 1 - log(2\u03c0))/2",
+      "source": "Bombieri-Lagarias 1999 (Selberg class formula)"
+    },
+    "Alternative_1": {
+      "c": -0.42278433509846713,
+      "description": "c = \u03b3 - 1",
+      "source": "Simplified version"
+    },
+    "Alternative_2": {
+      "c": -0.6303307007539063,
+      "description": "c = (\u03b3 - log(2\u03c0))/2",
+      "source": "Variant without -1 term"
+    }
+  },
+  "results": {
+    "Python_Session17": {
+      "c": -1.34172286830314,
+      "mse": 30193487062.91014,
+      "mae": 104246.81091244338,
+      "max_error": 439438.20968636876,
+      "C": 120.7013489094264,
+      "C_at_n": 100000,
+      "N0": null,
+      "margin_at_N0": null,
+      "N0_theoretical": 58275.26251422036
+    },
+    "Rust_Session18": {
+      "c": -0.476904291033879,
+      "mse": 43809190960.985725,
+      "mae": 126116.3470647643,
+      "max_error": 525920.0674132949,
+      "C": 144.45548920433413,
+      "C_at_n": 100000,
+      "N0": null,
+      "margin_at_N0": null,
+      "N0_theoretical": 83469.55344505397
+    },
+    "Theoretical_Correct": {
+      "c": -1.1303307007539063,
+      "mse": 33287958955.54188,
+      "mae": 109591.29099227468,
+      "max_error": 460577.4264412921,
+      "C": 126.50769874648095,
+      "C_at_n": 100000,
+      "N0": null,
+      "margin_at_N0": null,
+      "N0_theoretical": 64016.79136852152
+    },
+    "Alternative_1": {
+      "c": -0.42278433509846713,
+      "mse": 44745393495.344734,
+      "mae": 127485.04507996733,
+      "max_error": 531332.0630068361,
+      "C": 145.94201257447648,
+      "C_at_n": 100000,
+      "N0": null,
+      "margin_at_N0": null,
+      "N0_theoretical": 85196.28413715461
+    },
+    "Alternative_2": {
+      "c": -0.6303307007539063,
+      "mse": 41208992194.89048,
+      "mae": 122236.18231973243,
+      "max_error": 510577.4264412921,
+      "C": 140.2412961270515,
+      "C_at_n": 100000,
+      "N0": null,
+      "margin_at_N0": null,
+      "N0_theoretical": 78670.4845575814
+    }
+  },
+  "best_formula": "Python_Session17",
+  "recommendation": {
+    "formula": "c = \u03b3 - 1 - log(2\u03c0)/2",
+    "constant_c": -1.34172286830314,
+    "error_constant_C": 120.7013489094264,
+    "critical_threshold_N0": null,
+    "theoretical_justification": "Session 17 implementation"
+  }
+}

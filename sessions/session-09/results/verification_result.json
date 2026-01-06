@@ -1,0 +1,11 @@
+{
+  "li_criterion_satisfied": true,
+  "supports_rh": true,
+  "num_coefficients_checked": 100,
+  "all_positive": true,
+  "monotone_increasing": true,
+  "average_growth_rate": 0.1134929824414349,
+  "asymptotic_ratio_mean": 0.38502011254233165,
+  "min_lambda": 0.02194692000403714,
+  "max_lambda": 107.12017240882689
+}

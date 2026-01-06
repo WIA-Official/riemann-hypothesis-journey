@@ -1,0 +1,22 @@
+[package]
+name = "asymptotic_verification"
+version = "1.0.0"
+edition = "2021"
+authors = ["WIA Math Challenge - Session 18 Independent Verification"]
+description = "Independent Rust verification of asymptotic analysis from Session 17"
+
+[[bin]]
+name = "verify"
+path = "src/main.rs"
+
+[dependencies]
+rug = { version = "1.24", features = ["float", "complex"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+clap = { version = "4.4", features = ["derive"] }
+chrono = "0.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

@@ -1,0 +1,43 @@
+[package]
+name = "li_million"
+version = "1.0.0"
+edition = "2021"
+authors = ["WIA Math Challenge - Session 14"]
+description = "High-performance Li coefficient computation for RH verification"
+
+[[bin]]
+name = "million-lambda"
+path = "src/million_lambda.rs"
+
+[[bin]]
+name = "asymptotic-verifier"
+path = "src/asymptotic_verifier.rs"
+
+[[bin]]
+name = "positivity-prover"
+path = "src/positivity_prover.rs"
+
+[[bin]]
+name = "full-analysis"
+path = "src/main.rs"
+
+[dependencies]
+rug = { version = "1.24", features = ["float", "complex"] }
+rayon = "1.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+num-complex = "0.4"
+clap = { version = "4.4", features = ["derive"] }
+indicatif = "0.17"
+chrono = "0.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[profile.release-fast]
+inherits = "release"
+lto = "thin"
+codegen-units = 4
